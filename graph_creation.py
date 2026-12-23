@@ -94,4 +94,25 @@ def create_directed_bipartite_graph(nodes_list, active_kh_positions, large_numbe
 
 
 
+### TEST ###
+if __name__ == "__main__":
+    
+
+    test_nodes = ["0.0", "1.1", "1.2", "1.1.1", "1.1.3", "0.0.0"]
+    active_kh = ["1.1", "1.2"]
+
+    graph, set_1, set_2 = create_directed_bipartite_graph(
+        nodes_list = test_nodes,
+        active_kh_positions = active_kh,
+        large_number = 100
+    )
+
+    print("set_1:", set_1)
+    print("set_2:", set_2)
+    print(f"Total nodes: {len(graph['nodes'])}, Total edges: {len(graph['edges'])}")
+    print("Edges (u --> v : weight):")
+    for (u, v), weight in sorted(graph["edges"].items()):
+        print(f" {u} --> {v} : {weight}")
+
+
 
