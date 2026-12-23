@@ -30,7 +30,7 @@ def create_directed_bipartite_graph(nodes_list, active_kh_positions, large_numbe
     edges = {}
 
     def add_weight():
-        return random.randint(1, 2*large_number)
+        return random.randint(1, large_number)
 
 # Definition of node groups
     set_1 = [node for node in nodes_list if len(str(node).split(".")) == 2 or node == "0.0"]
